@@ -66,28 +66,28 @@
 (package! catppuccin-theme)
 
 ;;; Reading & Books
-(package! nov)
+;; (package! nov)
 
 ;;; AI Integration
-(package! claude-code
-  :recipe (:host github :repo "stevemolitor/claude-code.el" :branch "main"
-           :files ("*.el" (:exclude "images/*"))))
-;; Gleam
-(package! gleam-ts-mode
-  :recipe (:host github
-           :repo "gleam-lang/gleam-mode"
-           :branch "main"
+;; (package! claude-code
+;;   :recipe (:host github :repo "stevemolitor/claude-code.el" :branch "main"
+;;            :files ("*.el" (:exclude "images/*"))))
+;; ;; Gleam
+;; (package! gleam-ts-mode
+;;   :recipe (:host github
+;;            :repo "gleam-lang/gleam-mode"
+;;            :branch "main"
 
-           :files ("gleam-ts-*.el")))
+;;            :files ("gleam-ts-*.el")))
 ;; (package! roc-ts-mode)
 
 
 (straight-use-package
  '(eat :type git
-       :host codeberg
-       :repo "akib/emacs-eat"
-       :files ("*.el" ("term" "term/*.el") "*.texi"
-               "*.ti" ("terminfo/e" "terminfo/e/*")
-               ("terminfo/65" "terminfo/65/*")
-               ("integration" "integration/*")
-               (:exclude ".dir-locals.el" "*-tests.el"))))
+   :host codeberg
+   :repo "akib/emacs-eat"
+   :files ("*.el" ("term" "term/*.el") "*.texi"
+           "*.ti" ("terminfo/e" "terminfo/e/*")
+           ("terminfo/65" "terminfo/65/*")
+           ("integration" "integration/*")
+           (:exclude ".dir-locals.el" "*-tests.el"))))
